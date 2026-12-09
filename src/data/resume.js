@@ -30,13 +30,13 @@ export const experience = [
     when: 'Feb 2024 – Present',
     where: 'San Antonio, TX',
     points: [
-      'Promoted from front-end developer on a 10-person team to lead of a 4-person team, mentoring 3 junior developers.',
+      'Promoted from front-end developer to lead of a 4-person team; mentor 3 junior developers and review code for the whole ~10-developer shop.',
       'Co-built <a href="https://p1.dso.mil" target="_blank" rel="noopener">p1.dso.mil</a>, Platform One\'s public website, from scratch in two weeks with one other developer using Vue.js and Vuetify.',
-      'Stood up new projects on Party Bus by adapting a standard self-hosted GitLab CI/CD pipeline to each project\'s build, test and deployment needs.',
-      'Deployed Big Bang, Platform One\'s Kubernetes-based DevSecOps platform, on a k3d cluster using Flux and Helm (Istio service mesh, Kyverno policy engine), and gave the Big Bang team feedback on its getting-started documentation.',
-      'Review AI-generated code from teammates for security and compliance before merge, combining hand review with AI-assisted analysis.',
-      'Built the VitePress theme that brought Platform One\'s documentation sites onto a new design language first used on <a href="https://p1.dso.mil" target="_blank" rel="noopener">p1.dso.mil</a>, helped set up their CI/CD pipeline and deployment, and create and update pages on <a href="https://p1docs.dso.mil" target="_blank" rel="noopener">p1docs.dso.mil</a>.',
-      'Work in sprints with full Scrum ceremonies: planning, daily standups, reviews and retrospectives.',
+      'Later added the site\'s Roadmap (table and Kanban views) and Service Catalog pages, Vitest unit tests for 14 components and pages, and semantic HTML for accessibility.',
+      'Stood up 5 projects on Party Bus by adapting a standard self-hosted GitLab CI/CD pipeline to each project\'s build, test and deployment needs.',
+      'Deployed Big Bang, Platform One\'s Kubernetes-based DevSecOps platform, on a 3-node k3d cluster using Flux and Helm (Istio service mesh, Kyverno policy engine), and gave the Big Bang team feedback on its getting-started docs.',
+      'Review ~4 AI-generated merge requests a day for security and compliance, combining hand review with AI-assisted analysis; nearly all need a fix before merge.',
+      'Built the VitePress theme that moved Platform One\'s ~40-page documentation site onto the design language of <a href="https://p1.dso.mil" target="_blank" rel="noopener">p1.dso.mil</a>, helped set up its CI/CD pipeline and deployment, and create and update pages on <a href="https://p1docs.dso.mil" target="_blank" rel="noopener">p1docs.dso.mil</a>.',
     ],
   },
   {
@@ -46,11 +46,11 @@ export const experience = [
     when: 'Mar 2020 – Feb 2024',
     where: 'Montgomery, AL',
     points: [
-      'Built, maintained and deployed simulation tools supporting wargames for general officers and other senior military leaders.',
+      'Built and maintained custom simulation tools and deployed 3 commercial ones for wargames of ~40 players, including general officers and other senior military leaders.',
       'Supported dozens of joint wargames with partner nations including Japan, South Korea, Germany, France, the United Kingdom, New Zealand and Australia.',
-      'Customized units and statistics in a commercial wargame engine with Lua scripting.',
-      'Automated bulk updates to large Excel datasets with Visual Basic, replacing manual edits.',
-      'Trusted by the IT department to deploy and administer a wargame on a Red Hat Enterprise Linux server, outside my assigned duties.',
+      'Customized the full database of modern fighters, bombers, utility aircraft, surface-to-air missile systems and warships in a commercial wargame engine with Lua scripting.',
+      'Automated bulk updates to that database\'s Excel datasets with Visual Basic, at a scale manual edits couldn\'t handle.',
+      'Trusted by the IT department to deploy and administer a wargame on a Red Hat Enterprise Linux server for ~40 players, outside my assigned duties.',
     ],
   },
   {
@@ -80,7 +80,7 @@ export const projects = [
     wide: true,
     lede: 'A TrueNAS SCALE storage and application server on a refurbished Dell Precision T7910, racked with a Ubiquiti router, switch and access point.',
     points: [
-      'Hosts containerized services: a Jellyfin media server with GPU transcoding, a public Counter-Strike 2 server, a modded Minecraft server, and self-hosted Mattermost and Jitsi.',
+      'Hosts 9 containerized services used by about a dozen people: a Jellyfin media server with GPU transcoding, a public Counter-Strike 2 server, a modded Minecraft server, and self-hosted Mattermost and Jitsi.',
       'Publishes services on subdomains of a custom domain through Cloudflare Tunnel, with a LAN-side reverse proxy and wildcard TLS so viewers at home stream directly.',
       'Snapshots every app\'s data nightly to a separate pool.',
     ],
@@ -127,7 +127,7 @@ export const projects = [
     id: 'discord-bot',
     name: 'Recap-a-Bara: AI Discord bot',
     kind: 'Python',
-    lede: 'A Discord bot for a friend group that keeps all chat data on my own hardware.',
+    lede: 'A Discord bot for a ~100-member server that keeps all chat data on my own hardware.',
     points: [
       'Summarizes conversations with a self-hosted LLM (Qwen 3.8 27B) running on a separate machine on the LAN.',
       'Speaks typed messages in voice channels so members without microphones can take part.',
@@ -148,6 +148,19 @@ export const projects = [
     ],
     tags: ['Swift', 'SwiftUI', 'HealthKit', 'GRDB'],
     repo: 'rinNeso/morsel',
+  },
+  {
+    id: 'mibrary',
+    name: 'Mibrary: volunteer QA testing',
+    kind: 'iOS',
+    lede: 'Volunteer QA tester for a friend\'s iOS reading-tracker app through TestFlight since before its App Store launch; it now has a few thousand users.',
+    points: [
+      'Exploratory and edge-case testing of TestFlight builds on iPhone, including Apple\'s new iPhone Duo.',
+      'Reported dozens of bugs, all since fixed by the developer, and gave UX/UI feedback.',
+      'On the <a href="https://apps.apple.com/us/app/mibrary-book-tracker-tbr/id6758561299" target="_blank" rel="noopener">App Store</a> as Mibrary: Book Tracker &amp; TBR.',
+    ],
+    tags: ['iOS', 'TestFlight', 'QA'],
+    where: 'Volunteer QA',
   },
   {
     id: 'worlds-cal',
@@ -180,7 +193,7 @@ export const projects = [
     kind: 'Automation',
     lede: 'Insert a disc and walk away: it is copied, ejected and filed into the media library.',
     points: [
-      'Detects a new disc within about 10 seconds, copies it, then ejects the tray when done.',
+      'Detects a new disc within about 10 seconds, copies it, then ejects the tray when done. It has archived hundreds of discs.',
       'Files a rip automatically only when its title and runtime both match the movie database; anything uncertain goes to a review queue.',
     ],
     tags: ['Python', 'Bash', 'MakeMKV', 'Docker'],
